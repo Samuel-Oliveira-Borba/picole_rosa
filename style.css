@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+body {
+    background-color: rgb(97, 0, 74);
+}
+
+h1 {
+    color: pink;
+    font-size: 10rem;
+}
+
+h2 {
+    color: rgb(255, 192, 228);
+    font-size: 7.5rem;
+}
+
+li {
+    color: rgb(255, 192, 248);
+    font-size: 2rem;
+}
+
+ol ::marker {
+    color: rgb(255, 44, 230);
+}
+
+ul ::marker {
+    color: rgb(255, 44, 230);
+}
